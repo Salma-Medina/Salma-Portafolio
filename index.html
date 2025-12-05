@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Salma Medina - Desarrolladora Frontend</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navegación -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#inicio" class="logo" aria-label="Inicio">SM</a>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#inicio" class="nav-link active">Inicio</a></li>
+                <li><a href="#sobre-mi" class="nav-link">Sobre Mí</a></li>
+                <li><a href="#habilidades" class="nav-link">Habilidades</a></li>
+                <li><a href="#proyectos" class="nav-link">Proyectos</a></li>
+                <li><a href="#contacto" class="nav-link">Contacto</a></li>
+            </ul>
+            <button class="hamburger" id="hamburger" aria-label="Menú de navegación">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="inicio">
+        <div class="hero-container">
+            <div class="hero-content">
+                <span class="hero-subtitle">Hola, un gusto soy</span>
+                <h1 class="hero-title">Salma Medina</h1>
+                <p class="hero-description">
+                    Desarrolladora en formación apasionada por crear experiencias web increíbles. 
+                    Especializada en HTML, CSS y JavaScript, pero dispuesta al 100% a aprender más. Me encanta aprender y crear soluciones innovadoras.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#proyectos" class="btn btn-primary">
+                        <i class="fas fa-rocket"></i>
+                        Ver Proyectos
+                    </a>
+                    <a href="#contacto" class="btn btn-secondary">
+                        <i class="fas fa-envelope"></i>
+                        Contactar
+                    </a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <img src="https://images.unsplash.com/photo-1499951360447-b19be8fe80f5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Desarrollo web y programación">
+            </div>
+        </div>
+    </section>
+
+    <!-- Sobre Mí -->
+    <section class="section" id="sobre-mi">
+        <h2 class="section-title fade-in">Sobre Mí</h2>
+        <div class="about-content fade-in">
+            <div class="about-image">
+                <img src="https://images.unsplash.com/photo-1573164713988-8665fc963095?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Salma Medina - Desarrolladora">
+            </div>
+            <div class="about-text">
+                <p>
+                    Soy una persona con una gran pasión por la tecnología y el desarrollo web. 
+                    Me encanta resolver problemas complejos y convertir ideas creativas en aplicaciones funcionales y atractivas.
+                </p>
+                <p>
+                    Mi trayectoria comenzó en mi escuela secundaria, donde desarrollé habilidades basicas 
+                    en programación. Siempre estoy dispuesta a aprender nuevas 
+                    tecnologías y mejores prácticas para mejorar mis habilidades.
+                </p>
+                <p>
+                    Cuando no estoy programando, disfruto leyendo y creando proyectos personales 
+                    que me permiten explorar nuevas posibilidades.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Habilidades -->
+    <section class="section" id="habilidades">
+        <h2 class="section-title fade-in">Habilidades</h2>
+        <div class="skills-grid fade-in">
+            <div class="skill-category">
+                <h3><i class="fas fa-code"></i> Frontend</h3>
+                <div class="skill-list">
+                    <span class="skill-tag">HTML5</span>
+                    <span class="skill-tag">CSS3</span>
+                    <span class="skill-tag">JavaScript</span>
+                    <span class="skill-tag">Responsive Design</span>
+                    <span class="skill-tag">UI/UX</span>
+                </div>
+            </div>
+            <div class="skill-category">
+                <h3><i class="fas fa-tools"></i> Herramientas</h3>
+                <div class="skill-list">
+                    <span class="skill-tag">VS Code</span>
+                    <span class="skill-tag">Git & GitHub</span>
+                    <span class="skill-tag">Figma</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Proyectos -->
+    <section class="section" id="proyectos">
+        <h2 class="section-title fade-in">Proyectos</h2>
+        <div class="projects-grid fade-in">
+            <div class="project-card">
+                <div class="project-image">
+                    <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" alt="Juego de Reacción">
+                    <div class="project-overlay">
+                        <a href="https://github.com/Salma-Medina/Juego_Reaccion" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">
+                            <i class="fab fa-github"></i>
+                            Código
+                        </a>
+                    </div>
+                </div>
+                <div class="project-content">
+                    <h3 class="project-title">Juego de Reacción</h3>
+                    <p class="project-description">
+                        Aplicación web interactiva y dinámica que prueba los reflejos del usuario. 
+                        Juego divertido con puntuación y niveles de dificultad.
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-tag">HTML</span>
+                        <span class="tech-tag">CSS</span>
+                        <span class="tech-tag">JavaScript</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">
+                    <img src="https://images.unsplash.com/photo-1684679674829-fc7b436ec8e8?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Sistema Bancario">
+                    <div class="project-overlay">
+                        <a href="https://github.com/Salma-Medina/Acmebank" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">
+                            <i class="fab fa-github"></i>
+                            Código
+                        </a>
+                    </div>
+                </div>
+                <div class="project-content">
+                    <h3 class="project-title">Sistema Bancario</h3>
+                    <p class="project-description">
+                        Frontend completo para una plataforma bancaria con interfaz intuitiva, 
+                        simulaciones de transacciones y dashboard de cuentas.
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-tag">HTML</span>
+                        <span class="tech-tag">CSS</span>
+                        <span class="tech-tag">JavaScript</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">
+                    <img src="https://plus.unsplash.com/premium_photo-1672759455907-bdaef741cd88?q=80&w=1116&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="Login y Landing Page">
+                    <div class="project-overlay">
+                        <a href="https://github.com/Salma-Medina/Login-Landing" class="btn btn-secondary" target="_blank" rel="noopener noreferrer">
+                            <i class="fab fa-github"></i>
+                            Código
+                        </a>
+                    </div>
+                </div>
+                <div class="project-content">
+                    <h3 class="project-title">Login & Landing Page</h3>
+                    <p class="project-description">
+                        Sistema de autenticación con validación en tiempo real y landing page 
+                        responsive con animaciones y efectos visuales atractivos.
+                    </p>
+                    <div class="project-tech">
+                        <span class="tech-tag">HTML</span>
+                        <span class="tech-tag">CSS</span>
+                        <span class="tech-tag">JavaScript</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto -->
+    <section class="section" id="contacto">
+        <h2 class="section-title fade-in">Contacto</h2>
+        <div class="contact-container fade-in">
+            <div class="contact-info">
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <div>
+                        <h4>Email</h4>
+                        <a href="mailto:salmamedina2006@gmail.com" 
+                           target="_blank" 
+                           rel="noopener noreferrer"
+                           style="color: var(--primary-color); text-decoration: none;">
+                            salmamedina2006@gmail.com
+                        </a>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <i class="fas fa-phone"></i>
+                    </div>
+                    <div>
+                        <h4>Teléfono</h4>
+                        <p>+57 321 847 6313</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <div>
+                        <h4>Ubicación</h4>
+                        <p>Los Patios, Cúcuta, Norte de Santander, Colombia</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <i class="fab fa-linkedin"></i>
+                    </div>
+                    <div>
+                        <h4>Linkedin</h4>
+                        <a href="https://www.linkedin.com/in/salma-medina-b8965a375" 
+                           target="_blank" 
+                           rel="noopener noreferrer"
+                           style="color: var(--primary-color); text-decoration: none;">
+                            Linkedin - Salma Medina
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <form class="contact-form">
+                <div class="form-group">
+                    <label for="name">Nombre</label>
+                    <input type="text" id="name" name="name" required placeholder="Tu nombre">
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required placeholder="tu@email.com">
+                </div>
+                <div class="form-group">
+                    <label for="subject">Asunto</label>
+                    <input type="text" id="subject" name="subject" required placeholder="¿En qué puedo ayudarte?">
+                </div>
+                <div class="form-group">
+                    <label for="message">Mensaje</label>
+                    <textarea id="message" name="message" required placeholder="Escribe tu mensaje aquí..."></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary">
+                    <i class="fas fa-paper-plane"></i>
+                    Enviar Mensaje
+                </button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="social-links">
+            <a href="https://github.com/Salma-Medina" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                <i class="fab fa-github"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/salma-medina-b8965a375" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                <i class="fab fa-linkedin"></i>
+            </a>
+        </div>
+        <p>© 2025 Salma Medina. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
